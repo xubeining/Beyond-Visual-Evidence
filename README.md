@@ -9,7 +9,6 @@
 This repository contains the official code for **Beyond Visual Evidence: Revealing and Mitigating Relational Privacy Leakage in Document MLLMs**, accepted as an **ACM MM 2026 Poster**.
 
 > The paper link above is a placeholder and will be updated after the arXiv version is released.
-> The manuscript PDF is intentionally not included in this repository.
 
 ## Introduction
 
