@@ -2,6 +2,14 @@
 
 **Revealing and Mitigating Relational Privacy Leakage in Document MLLMs**
 
+<p align="center">
+  <span style="color:#1f77b4"><strong>Beining Xu*</strong></span>,
+  <span style="color:#1f77b4"><strong>Hairui Wang*</strong></span>,
+  <span style="color:#1f77b4"><strong>Jiaxin Wang</strong></span>,
+  <span style="color:#1f77b4"><strong>Changsheng Chen&dagger;</strong></span>,
+  <span style="color:#1f77b4"><strong>Anirban Chakraborty</strong></span>
+</p>
+
 [![arXiv](https://img.shields.io/badge/arXiv-2608.00000-b31b1b.svg)](https://arxiv.org/abs/2608.00000)
 [![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
 [![Conference](https://img.shields.io/badge/ACM%20MM-2026%20Poster-green.svg)](https://2026.acmmm.org/)
