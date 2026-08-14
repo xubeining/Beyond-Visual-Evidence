@@ -8,7 +8,7 @@
   <a href="#"><strong>Anirban Chakraborty</strong></a>
 </h3>
 
-[![arXiv](https://img.shields.io/badge/arXiv-2608.00000-b31b1b.svg)](https://arxiv.org/abs/2608.00000)
+[![arXiv](https://img.shields.io/badge/arXiv-2608.12911-b31b1b.svg)](https://arxiv.org/abs/2608.12911)
 [![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
 [![Conference](https://img.shields.io/badge/ACM%20MM-2026%20Poster-green.svg)](https://2026.acmmm.org/)
 
