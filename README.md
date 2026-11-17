@@ -11,7 +11,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2608.12911-b31b1b.svg)](https://arxiv.org/abs/2608.12911)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-IDNet%20Checkpoints-yellow?logo=huggingface)](https://huggingface.co/Stanley11/Beyond-Visual-Evidence-IDNet)
 [![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
-[![Conference](https://img.shields.io/badge/ACM%20MM-2026%20Poster-green.svg)](https://2026.acmmm.org/)
+[![Conference](https://img.shields.io/badge/ACM%20MM-2026%20Poster-green.svg)](https://dl.acm.org/doi/10.1145/3767308.3835901)
 
 This repository contains the official code for **Beyond Visual Evidence: Revealing and Mitigating Relational Privacy Leakage in Document MLLMs**, accepted as an **ACM MM 2026 Poster**.
 
